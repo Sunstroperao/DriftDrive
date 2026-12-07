@@ -15,27 +15,6 @@ DriftDrive consists of two components:
 
 DriftDrive can be integrated into existing multi-proposal planners **without modifying their architectures or introducing additional inference-time computation**.
 
-## Main Results
-
-DriftDrive consistently improves planning performance across regression-, diffusion-, and world-model-based planners.
-
-**NAVSIM v1 / v2**
-
-| Planner | PDMS (v1) ↑ | EPDMS (v2) ↑ |
-|---|:---:|:---:|
-| DrivoR | 92.8 → **93.4** | 88.8 → **89.7** |
-| DiffusionDrive | 87.5 → **88.5** | 88.0 → **88.8** |
-| WoTE | 86.0 → **86.8** | 86.1 → **86.9** |
-
-**Bench2Drive**
-
-| Planner | Driving Score ↑ |
-|---|:---:|
-| DriveTransformer | 63.46 → **69.58** |
-| iPad | 65.02 → **70.12** |
-
-*Bench2Drive uses the expert-only MSD variant without evaluator-based reference mining.*
-
 ## Getting Started
 
 Installation, dataset preparation, training, and evaluation instructions will be provided with the code release.
