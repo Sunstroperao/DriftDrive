@@ -75,4 +75,4 @@ If you find DriftDrive useful in your research, please consider citing our paper
 
 ## ❤️ Acknowledgments
 
-We thank the authors of DrivoR, DiffusionDrive, WoTE, DriveTransformer, and iPad for their contributions to open research in end-to-end autonomous driving.
+We thank the authors of [DrivoR](https://github.com/valeoai/DrivoR), [DiffusionDrive](https://github.com/hustvl/DiffusionDrive), [WoTE](https://github.com/liyingyanUCAS/WoTE), [DriveTransformer](https://github.com/Thinklab-SJTU/DriveTransformer), and [iPad](https://github.com/Kguo-cs/iPad) for their contributions to open research in end-to-end autonomous driving.
